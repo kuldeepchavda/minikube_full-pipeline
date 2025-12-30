@@ -1,0 +1,30 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: app1-testing # This is the name of the Deployment object.
+  labels:
+    app: app1
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: app1_testing   # tells which pods to select,selector.matchLabels == template.metadata.labels
+  template:
+    metadata:
+      labels:
+        app: app1_testing
+    spec:
+      containers:
+        - name: nginx
+          image: kuldeepchavda/testing_default
+          ports:
+            - containerPort: 5173
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"

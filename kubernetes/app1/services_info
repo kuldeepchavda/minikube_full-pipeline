@@ -1,0 +1,7 @@
+NAME                    TYPE            CLUSTER-IP      EXTERNAL-IP   	PORT(S)             AGE
+app1-service      		LoadBalancer   	10.103.6.184    <pending>     	8000:30011/TCP      3m19s
+kubernetes        		ClusterIP      	10.96.0.1       <none>        	443/TCP             2d15h
+mongodb-service         ClusterIP       10.98.175.149   <none>        	27017/TCP           24h
+nginx-service     		LoadBalancer   	10.100.52.52    <pending>     	8000:30000/TCP      24h
+testing-app2     		LoadBalancer   	10.104.4.138    <pending>     	8000:30340/TCP      15h
+testing-service   		NodePort       	10.109.253.38   <none>        	80:31000/TCP        25h
